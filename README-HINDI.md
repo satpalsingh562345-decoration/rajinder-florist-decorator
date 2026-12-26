@@ -27,7 +27,7 @@ Dhyan: ZIP file ko as-is upload mat karein. Pehle Extract karein, phir uske anda
 
 ## Zaroori: WhatsApp number add karein
 `script.js` kholein aur yeh line dhoondein:
-`const BUSINESS_WHATSAPP = "91XXXXXXXXXX";`
+`const BUSINESS_WHATSAPP = "917206751810";`
 Ismein apna WhatsApp number country code 91 ke saath likhein, bina + ya spaces ke.
 Example format: `919876543210`
 
@@ -42,3 +42,8 @@ Website deploy hone ke baad `/admin/` kholne par Decap CMS login screen milegi. 
 
 ## Privacy
 Website par bank account number ya private financial details kabhi publish na karein.
+
+
+## Confirmed business contact details
+- Phone / WhatsApp: +91 72067 51810
+- Email: satpalsingh562345@gmail.com

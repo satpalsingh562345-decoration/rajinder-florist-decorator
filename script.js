@@ -1,7 +1,7 @@
 // BUSINESS SETTINGS
 // Add the business WhatsApp number below using country code 91, without + or spaces.
 // Example format: 919876543210
-const BUSINESS_WHATSAPP = "91XXXXXXXXXX";
+const BUSINESS_WHATSAPP = "917206751810";
 
 document.getElementById("year").textContent = new Date().getFullYear();
 
